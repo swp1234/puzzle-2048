@@ -20,10 +20,10 @@
     "moreGames": "おすすめゲーム"
   },
   "related": {
-    "blockPuzzle": "ブロックパズル",
-    "numberPuzzle": "ナンバーパズル",
-    "emojiMerge": "絵文字マージ",
-    "idleClicker": "アイドルクリッカー"
+    "iqTest": "IQテスト",
+    "brainType": "脳タイプ診断",
+    "reactionTest": "反射神経テスト",
+    "stressCheck": "ストレス診断"
   },
   "recommendations": {
     "title": "他のゲームも遊ぼう"

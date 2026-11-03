@@ -20,10 +20,10 @@
     "moreGames": "Больше игр"
   },
   "related": {
-    "blockPuzzle": "Блок-пазл",
-    "numberPuzzle": "Числовой пазл",
-    "emojiMerge": "Эмодзи Мердж",
-    "idleClicker": "Кликер"
+    "iqTest": "Тест IQ",
+    "brainType": "Тип мозга",
+    "reactionTest": "Тест реакции",
+    "stressCheck": "Тест на стресс"
   },
   "recommendations": {
     "title": "Больше игр"

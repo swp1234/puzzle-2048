@@ -20,10 +20,10 @@
     "moreGames": "Más Juegos"
   },
   "related": {
-    "blockPuzzle": "Puzzle de bloques",
-    "numberPuzzle": "Puzzle numérico",
-    "emojiMerge": "Emoji Merge",
-    "idleClicker": "Idle Clicker"
+    "iqTest": "Test de CI",
+    "brainType": "Tipo Cerebral",
+    "reactionTest": "Test de Reacción",
+    "stressCheck": "Test de Estrés"
   },
   "recommendations": {
     "title": "Más Juegos"

@@ -20,10 +20,10 @@
     "moreGames": "Daha Fazla Oyun"
   },
   "related": {
-    "blockPuzzle": "Blok Bulmaca",
-    "numberPuzzle": "Sayı Bulmacası",
-    "emojiMerge": "Emoji Birleştirme",
-    "idleClicker": "Tıklama Oyunu"
+    "iqTest": "IQ Testi",
+    "brainType": "Beyin Tipi Testi",
+    "reactionTest": "Reaksiyon Testi",
+    "stressCheck": "Stres Testi"
   },
   "recommendations": {
     "title": "Daha Fazla Oyun"

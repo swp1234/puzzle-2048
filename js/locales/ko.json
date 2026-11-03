@@ -20,10 +20,10 @@
     "moreGames": "추천 게임"
   },
   "related": {
-    "blockPuzzle": "블록 퍼즐",
-    "numberPuzzle": "숫자 퍼즐",
-    "emojiMerge": "이모지 머지",
-    "idleClicker": "아이들 클리커"
+    "iqTest": "IQ 테스트",
+    "brainType": "뇌 유형 테스트",
+    "reactionTest": "반응속도 테스트",
+    "stressCheck": "스트레스 지수 측정"
   },
   "recommendations": {
     "title": "이것도 해보세요"

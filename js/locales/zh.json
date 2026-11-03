@@ -20,10 +20,10 @@
     "moreGames": "更多游戏"
   },
   "related": {
-    "blockPuzzle": "方块拼图",
-    "numberPuzzle": "数字拼图",
-    "emojiMerge": "表情合并",
-    "idleClicker": "放置点击"
+    "iqTest": "IQ智商测试",
+    "brainType": "大脑类型测试",
+    "reactionTest": "反应速度测试",
+    "stressCheck": "压力测试"
   },
   "recommendations": {
     "title": "更多游戏"
