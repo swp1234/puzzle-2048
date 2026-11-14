@@ -321,6 +321,7 @@ class I18n {
 
 // Create global instance
 const i18n = new I18n();
+window.i18n = i18n;
 
 // Initialize when DOM is ready
 if (document.readyState === 'loading') {
