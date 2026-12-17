@@ -28,6 +28,9 @@
   <link rel="alternate" hreflang="de" href="https://dopabrain.com/puzzle-2048/coach.html?lang=de">
   <link rel="alternate" hreflang="fr" href="https://dopabrain.com/puzzle-2048/coach.html?lang=fr">
   <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/puzzle-2048/coach.html">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/coach.css">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
   <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-J8GSWM40TV',{'anonymize_ip':true,'allow_google_signals':false});</script>
@@ -55,10 +58,15 @@
         </select>
       </label>
     </nav>
-    <p class="eyebrow" data-i18n="eyebrow">2048 POSITION LAB · NO SIGN-UP</p>
-    <h1 data-i18n="title">2048 Board Analyzer</h1>
-    <p class="lead" data-i18n="lead">Enter the tiles you see. The coach simulates every legal direction, previews the board before a random tile appears, and explains the strongest next move.</p>
-    <div class="hero-chips"><span data-i18n="chipRules">Exact merge rules</span><span data-i18n="chipMoves">Four-move comparison</span><span data-i18n="chipLocal">Runs locally</span><span data-i18n="chipLookahead">One-step lookahead</span></div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow" data-i18n="eyebrow">2048 POSITION LAB · NO SIGN-UP</p>
+        <h1 data-i18n="title">2048 Board Analyzer</h1>
+        <p class="lead" data-i18n="lead">Enter the tiles you see. The coach simulates every legal direction, previews the board before a random tile appears, and explains the strongest next move.</p>
+        <div class="hero-chips"><span data-i18n="chipRules">Exact merge rules</span><span data-i18n="chipMoves">Four-move comparison</span><span data-i18n="chipLocal">Runs locally</span><span data-i18n="chipLookahead">One-step lookahead</span></div>
+      </div>
+      <div class="hero-art"><img src="/portal/img/art/coach-2048.jpg" alt="2048 Board Analyzer" width="480" height="270" decoding="async"></div>
+    </div>
   </header>
 
   <main>
@@ -79,7 +87,7 @@
       </article>
 
       <article class="panel result-panel" aria-live="polite">
-        <div id="resultEmpty" class="result-empty"><span>🧭</span><h2 data-i18n="emptyTitle">Your next move starts here</h2><p data-i18n="emptyBody">Load a sample or enter your board, then compare every legal direction.</p></div>
+        <div id="resultEmpty" class="result-empty"><div class="empty-art"><img src="/portal/img/art/coach-2048.jpg" alt="" width="320" height="180" loading="lazy" decoding="async"></div><h2 data-i18n="emptyTitle">Your next move starts here</h2><p data-i18n="emptyBody">Load a sample or enter your board, then compare every legal direction.</p></div>
         <div id="resultContent" hidden>
           <p class="kicker" data-i18n="step2">STEP 2 · COMPARE MOVES</p>
           <div class="recommendation"><span id="bestArrow" aria-hidden="true">←</span><div><small data-i18n="recommendation">RECOMMENDED NEXT MOVE</small><h2 id="bestMove">Left</h2><p id="confidence"></p></div></div>
