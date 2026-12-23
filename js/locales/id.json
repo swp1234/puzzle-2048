@@ -44,5 +44,9 @@
     "audio": "Audio tidak tersedia. Anda dapat melanjutkan.",
     "network": "Periksa koneksi Anda dan coba lagi.",
     "general": "Terjadi kesalahan. Muat ulang atau coba lagi."
+  },
+  "head": {
+    "title": "Puzzle 2048 | DopaBrain",
+    "description": "Game penggabungan ubin angka. Gratis di browser, tanpa mendaftar."
   }
 }

@@ -44,5 +44,9 @@
     "audio": "Áudio indisponível. Você pode continuar.",
     "network": "Verifique sua conexão e tente novamente.",
     "general": "Algo deu errado. Atualize ou tente novamente."
+  },
+  "head": {
+    "title": "Puzzle 2048 | DopaBrain",
+    "description": "Jogo de fusão de tiles numéricos. Grátis no navegador e sem cadastro."
   }
 }

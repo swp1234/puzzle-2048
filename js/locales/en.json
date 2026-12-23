@@ -44,5 +44,9 @@
     "audio": "Audio unavailable. You can still continue.",
     "network": "Please check your connection and try again.",
     "general": "Something went wrong. Please refresh or try again."
+  },
+  "head": {
+    "title": "2048 Puzzle - Free Online Number Game | DopaBrain",
+    "description": "Play 2048 free online. Swipe to merge number tiles, undo moves, track your best score, and use the strategy coach to improve your path to 2048."
   }
 }

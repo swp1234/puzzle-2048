@@ -44,5 +44,9 @@
     "audio": "Ses kullanılamıyor. Devam edebilirsiniz.",
     "network": "Bağlantınızı kontrol edip tekrar deneyin.",
     "general": "Bir şeyler ters gitti. Yenileyip tekrar deneyin."
+  },
+  "head": {
+    "title": "2048 Bulmaca | DopaBrain",
+    "description": "Sayı karosu birleştirme oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
   }
 }

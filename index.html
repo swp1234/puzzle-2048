@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="robots" content="index, follow, max-image-preview:large">
-    <meta name="description" content="Play 2048 free online. Swipe to merge number tiles, undo moves, track your best score, and use the strategy coach to improve your path to 2048.">
+    <meta name="description" data-i18n="head.description" content="Play 2048 free online. Swipe to merge number tiles, undo moves, track your best score, and use the strategy coach to improve your path to 2048.">
     <meta name="dateModified" content="2026-12-05">
     <meta name="theme-color" content="#FBFAF5">
     <meta name="apple-mobile-web-app-capable" content="yes">
@@ -104,7 +104,7 @@
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://www.google-analytics.com">
 
-    <title data-i18n="game.title">2048 Puzzle - Free Online Number Game | DopaBrain</title>
+    <title data-i18n="head.title">2048 Puzzle - Free Online Number Game | DopaBrain</title>
     <link rel="manifest" href="manifest.json">
     <link rel="icon" type="image/svg+xml" href="icon-192.svg">
     <link rel="apple-touch-icon" href="icon-192.svg">
@@ -376,5 +376,6 @@ if ('serviceWorker' in navigator) {
 <script>
 (function(){var l=new URLSearchParams(location.search).get('lang')||localStorage.getItem('app_language')||'en',c={ko:['보드 포지션 분석','스와이프 전에 네 방향을 비교하세요'],zh:['分析当前棋盘','滑动前比较四个方向'],ja:['盤面を分析','スワイプ前に4方向を比較'],es:['Analizar una posición','Compara los cuatro movimientos'],pt:['Analisar uma posição','Compare as quatro jogadas'],id:['Analisis posisi papan','Bandingkan empat langkah'],tr:['Tahta konumunu analiz et','Dört hamleyi karşılaştır'],de:['Brettposition analysieren','Vergleiche alle vier Züge'],fr:['Analyser une position','Comparez les quatre coups'],hi:['बोर्ड स्थिति का विश्लेषण','चारों चालों की तुलना करें'],ru:['Анализ позиции','Сравните четыре хода']},a=document.getElementById('board-coach-link');if(!a)return;var t=c[l]||['Analyze a board position','Compare all four moves before you swipe'];a.querySelector('strong').textContent=t[0];a.querySelector('small').textContent=t[1];var u=new URL(a.href,location.href);u.searchParams.set('lang',l);a.href=u.pathname+u.search;a.addEventListener('click',function(){if(typeof gtag==='function')gtag('event','coach_2048_game_click',{event_category:'engagement',source_app:'puzzle_2048',surface_name:'game_controls',content_locale:l,revenue_goal:'daily_0_10'})})}());
 </script>
+<script src="/portal/js/app-head.js" defer></script>
 </body>
 </html>

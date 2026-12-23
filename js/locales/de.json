@@ -44,5 +44,9 @@
     "audio": "Audio nicht verfügbar. Sie können fortfahren.",
     "network": "Bitte Verbindung prüfen und erneut versuchen.",
     "general": "Etwas ist schiefgelaufen. Bitte aktualisieren oder erneut versuchen."
+  },
+  "head": {
+    "title": "2048 Puzzle | DopaBrain",
+    "description": "Zahlenplättchen-Fusionsspiel. Kostenlos im Browser, ohne Anmeldung."
   }
 }

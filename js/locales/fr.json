@@ -44,5 +44,9 @@
     "audio": "Audio indisponible. Vous pouvez continuer.",
     "network": "Vérifiez votre connexion et réessayez.",
     "general": "Un problème est survenu. Rafraîchissez ou réessayez."
+  },
+  "head": {
+    "title": "Puzzle 2048 | DopaBrain",
+    "description": "Jeu de fusion de tuiles numériques. Gratuit dans le navigateur, sans inscription."
   }
 }
