@@ -3,7 +3,7 @@
  * Enables offline functionality and caching
  */
 
-const CACHE_NAME = 'puzzle2048-v10';
+const CACHE_NAME = 'puzzle2048-v11';
 const ASSETS_TO_CACHE = [
     './',
     'index.html',
