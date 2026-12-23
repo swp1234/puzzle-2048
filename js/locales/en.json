@@ -17,7 +17,10 @@
     "shareScore": "Share Score",
     "moves": "Moves",
     "maxTile": "Max Tile",
-    "moreGames": "More Games"
+    "moreGames": "More Games",
+    "moveCount": "Moves {count}",
+    "combo": "{count}x combo",
+    "newBest": "New best!"
   },
   "related": {
     "iqTest": "IQ Test",
@@ -48,5 +51,11 @@
   "head": {
     "title": "2048 Puzzle - Free Online Number Game | DopaBrain",
     "description": "Play 2048 free online. Swipe to merge number tiles, undo moves, track your best score, and use the strategy coach to improve your path to 2048."
+  },
+  "guide": {
+    "articles": "Related article"
+  },
+  "a11y": {
+    "skip": "Skip to content"
   }
 }

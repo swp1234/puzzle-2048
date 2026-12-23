@@ -17,7 +17,10 @@
     "shareScore": "Compartilhar",
     "moves": "Movimentos",
     "maxTile": "Peça Máxima",
-    "moreGames": "Mais Jogos"
+    "moreGames": "Mais Jogos",
+    "moveCount": "Jogadas {count}",
+    "combo": "Combo x{count}",
+    "newBest": "Novo recorde!"
   },
   "related": {
     "iqTest": "Teste de QI",
@@ -48,5 +51,11 @@
   "head": {
     "title": "Puzzle 2048 | DopaBrain",
     "description": "Jogo de fusão de tiles numéricos. Grátis no navegador e sem cadastro."
+  },
+  "guide": {
+    "articles": "Artigo relacionado"
+  },
+  "a11y": {
+    "skip": "Pular para o conteúdo"
   }
 }

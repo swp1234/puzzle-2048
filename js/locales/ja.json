@@ -17,7 +17,10 @@
     "shareScore": "スコア共有",
     "moves": "手数",
     "maxTile": "最高タイル",
-    "moreGames": "おすすめゲーム"
+    "moreGames": "おすすめゲーム",
+    "moveCount": "手数 {count}",
+    "combo": "{count}コンボ",
+    "newBest": "自己ベスト！"
   },
   "related": {
     "iqTest": "IQテスト",
@@ -48,5 +51,11 @@
   "head": {
     "title": "2048 パズル | DopaBrain",
     "description": "数字タイルマージゲーム。 登録不要、ブラウザで無料で使えます。"
+  },
+  "guide": {
+    "articles": "関連記事"
+  },
+  "a11y": {
+    "skip": "コンテンツへスキップ"
   }
 }

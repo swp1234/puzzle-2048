@@ -17,7 +17,10 @@
     "shareScore": "Teilen",
     "moves": "Züge",
     "maxTile": "Höchste Kachel",
-    "moreGames": "Mehr Spiele"
+    "moreGames": "Mehr Spiele",
+    "moveCount": "Züge {count}",
+    "combo": "{count}er-Kombo",
+    "newBest": "Neuer Rekord!"
   },
   "related": {
     "iqTest": "IQ-Test",
@@ -48,5 +51,11 @@
   "head": {
     "title": "2048 Puzzle | DopaBrain",
     "description": "Zahlenplättchen-Fusionsspiel. Kostenlos im Browser, ohne Anmeldung."
+  },
+  "guide": {
+    "articles": "Passender Artikel"
+  },
+  "a11y": {
+    "skip": "Zum Inhalt springen"
   }
 }

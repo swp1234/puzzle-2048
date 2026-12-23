@@ -1,3 +1,9 @@
+// 숫자가 들어가는 짧은 문구를 현재 언어로 만든다.
+function say(key, fallback, count) {
+    const text = window.i18n && typeof i18n.t === 'function' ? i18n.t(key) : fallback;
+    return (text && text !== key ? text : fallback).replace('{count}', count);
+}
+
 /**
  * 2048 Puzzle Game - Main Application
  * Smooth slide animations, merge tracking, swipe/keyboard controls
@@ -69,7 +75,7 @@ class Game2048 {
         this.keepPlaying = false;
         this.gridElement.innerHTML = '';
         const mc = document.getElementById('move-counter');
-        if (mc) mc.textContent = 'Moves: 0';
+        if (mc) mc.textContent = say('game.moveCount', 'Moves {count}', 0);
 
         if (!freshGame && this.loadGameState()) {
             // Restored from saved state
@@ -715,7 +721,7 @@ class Game2048 {
             el.style.cssText = 'position:fixed;top:50%;left:50%;transform:translate(-50%,-50%) scale(0);font-size:48px;font-weight:800;color:var(--accent,#f39c12);text-shadow:0 0 20px rgba(243,156,18,0.5);pointer-events:none;z-index:100;transition:transform 0.2s cubic-bezier(0.4,0,0.2,1),opacity 0.3s;opacity:0;';
             document.body.appendChild(el);
         }
-        el.textContent = `${this.combo}x COMBO`;
+        el.textContent = say('game.combo', '{count}x combo', this.combo);
         el.style.transform = 'translate(-50%,-50%) scale(1)';
         el.style.opacity = '1';
         clearTimeout(this.comboTimer);
@@ -808,7 +814,7 @@ class Game2048 {
             const container = document.querySelector('.game-container');
             if (container) container.insertBefore(el, container.firstChild);
         }
-        el.textContent = `Moves: ${this.moves}`;
+        el.textContent = say('game.moveCount', 'Moves {count}', this.moves);
     }
 
     showNewBest() {
@@ -819,7 +825,7 @@ class Game2048 {
             el.style.cssText = 'position:fixed;top:20%;left:50%;transform:translate(-50%,-50%) scale(0);font-size:32px;font-weight:800;color:#fbbf24;text-shadow:0 0 30px rgba(251,191,36,0.6);pointer-events:none;z-index:200;transition:transform 0.3s cubic-bezier(0.34,1.56,0.64,1),opacity 0.4s;opacity:0;white-space:nowrap;';
             document.body.appendChild(el);
         }
-        el.textContent = 'NEW BEST!';
+        el.textContent = say('game.newBest', 'New best!');
         el.style.transform = 'translate(-50%,-50%) scale(1.2)';
         el.style.opacity = '1';
         setTimeout(() => {

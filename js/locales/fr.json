@@ -17,7 +17,10 @@
     "shareScore": "Partager",
     "moves": "Mouvements",
     "maxTile": "Tuile Max",
-    "moreGames": "Plus de Jeux"
+    "moreGames": "Plus de Jeux",
+    "moveCount": "Coups {count}",
+    "combo": "Combo x{count}",
+    "newBest": "Nouveau record !"
   },
   "related": {
     "iqTest": "Test de QI",
@@ -48,5 +51,11 @@
   "head": {
     "title": "Puzzle 2048 | DopaBrain",
     "description": "Jeu de fusion de tuiles numériques. Gratuit dans le navigateur, sans inscription."
+  },
+  "guide": {
+    "articles": "Article lié"
+  },
+  "a11y": {
+    "skip": "Aller au contenu"
   }
 }

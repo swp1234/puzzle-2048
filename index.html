@@ -111,6 +111,7 @@
     <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
+<style>html:not([lang="en"]) [data-post="en"],html:not([lang="ja"]) [data-post="ja"],html:not([lang="en"]):not([lang="ja"]) [data-post="enja"]{display:none!important}</style>
 </head>
 <body data-ad-serving="suspended-invalid-traffic-2026-09-03">
     <div class="app-loader" id="app-loader">
@@ -118,7 +119,7 @@
     </div>
 
     <!-- Skip to main content link -->
-    <a href="#main-content" class="skip-link">Skip to main content</a>
+    <a href="#main-content" class="skip-link" data-i18n="a11y.skip">Skip to main content</a>
 
     <!-- Sound Toggle -->
     <button id="sound-toggle" class="sound-toggle" aria-label="Toggle sound" title="Toggle Sound">🔊</button>
@@ -334,21 +335,14 @@
 
     <!-- Related Articles & Portal Link -->
     <nav style="max-width:480px;margin:24px auto 0;padding:0 16px" aria-label="Related articles">
-        <p style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center">📖 Related Articles</p>
+        <p data-post="enja" style="font-size:13px;font-weight:600;margin-bottom:8px;opacity:0.6;text-align:center">📖 <span data-i18n="guide.articles">관련 글</span></p>
         <div style="display:flex;flex-direction:column;gap:6px">
-            <a href="/portal/blog/en/number-puzzle-2048-tips.html" style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">2048 Puzzle Tips: Strategy to Reach the Highest Score</a>
-            <a href="/portal/blog/ja/2048-puzzle-strategy-guide.html" style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">2048パズル攻略ガイド - 高スコアの秘訣</a>
+            <a data-post="en" href="/portal/blog/en/number-puzzle-2048-tips.html" style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">2048 Puzzle Tips: Strategy to Reach the Highest Score</a>
+            <a data-post="ja" href="/portal/blog/ja/2048-puzzle-strategy-guide.html" style="display:block;padding:10px 14px;background:rgba(128,128,128,0.1);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;opacity:0.7">2048パズル攻略ガイド - 高スコアの秘訣</a>
         </div>
-        <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:8px 12px;opacity:0.5;font-size:13px;text-decoration:none;color:inherit">← DopaBrain Home</a></p>
+        <p style="text-align:center;margin-top:16px"><a href="https://dopabrain.com/portal/" style="display:inline-flex;align-items:center;min-height:44px;min-width:44px;padding:8px 12px;opacity:0.5;font-size:13px;text-decoration:none;color:inherit">← DopaBrain</a></p>
     </nav>
 
-        <!-- Related Games (SEO Internal Links) -->
-    <section class="related-games" style="margin:20px auto;padding:16px;max-width:480px;background:rgba(255,255,255,0.05);border-radius:12px;">
-      <p style="font-size:13px;color:#aaa;margin:0 0 8px 0;font-weight:600;">More Free Games</p>
-      <div style="display:flex;gap:8px;flex-wrap:wrap;">
-        <a href="/minesweeper/" style="padding:6px 12px;background:rgba(255,255,255,0.08);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;">💣 Minesweeper</a>
-      </div>
-    </section>
     <script src="/portal/js/cross-promo.js" defer></script>
     <script src="/portal/js/pwa-install.js" defer></script>
     <style>

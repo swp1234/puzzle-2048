@@ -17,7 +17,10 @@
     "shareScore": "Compartir",
     "moves": "Movimientos",
     "maxTile": "Ficha Máxima",
-    "moreGames": "Más Juegos"
+    "moreGames": "Más Juegos",
+    "moveCount": "Movimientos {count}",
+    "combo": "Combo x{count}",
+    "newBest": "¡Nuevo récord!"
   },
   "related": {
     "iqTest": "Test de CI",
@@ -48,5 +51,11 @@
   "head": {
     "title": "Puzzle 2048 | DopaBrain",
     "description": "Juego de fusión de fichas numéricas. Gratis en tu navegador y sin registro."
+  },
+  "guide": {
+    "articles": "Artículo relacionado"
+  },
+  "a11y": {
+    "skip": "Saltar al contenido"
   }
 }

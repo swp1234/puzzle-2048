@@ -17,7 +17,10 @@
     "shareScore": "Puanı Paylaş",
     "moves": "Hamle",
     "maxTile": "En Yüksek Karo",
-    "moreGames": "Daha Fazla Oyun"
+    "moreGames": "Daha Fazla Oyun",
+    "moveCount": "Hamle {count}",
+    "combo": "{count}x kombo",
+    "newBest": "Yeni rekor!"
   },
   "related": {
     "iqTest": "IQ Testi",
@@ -48,5 +51,11 @@
   "head": {
     "title": "2048 Bulmaca | DopaBrain",
     "description": "Sayı karosu birleştirme oyunu. Tarayıcıda ücretsiz, kayıt gerekmez."
+  },
+  "guide": {
+    "articles": "İlgili yazı"
+  },
+  "a11y": {
+    "skip": "İçeriğe geç"
   }
 }

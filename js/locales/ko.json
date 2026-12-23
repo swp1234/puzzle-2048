@@ -17,7 +17,10 @@
     "shareScore": "점수 공유",
     "moves": "이동 횟수",
     "maxTile": "최고 타일",
-    "moreGames": "추천 게임"
+    "moreGames": "추천 게임",
+    "moveCount": "이동 {count}",
+    "combo": "{count}연속 합치기",
+    "newBest": "최고 기록!"
   },
   "related": {
     "iqTest": "IQ 테스트",
@@ -48,5 +51,11 @@
   "head": {
     "title": "2048 퍼즐 | DopaBrain",
     "description": "타일 합치기 숫자 게임. 가입 없이 브라우저에서 무료로 이용할 수 있어요."
+  },
+  "guide": {
+    "articles": "관련 글"
+  },
+  "a11y": {
+    "skip": "본문으로 건너뛰기"
   }
 }

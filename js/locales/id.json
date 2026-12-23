@@ -17,7 +17,10 @@
     "shareScore": "Bagikan Skor",
     "moves": "Langkah",
     "maxTile": "Ubin Tertinggi",
-    "moreGames": "Game Lainnya"
+    "moreGames": "Game Lainnya",
+    "moveCount": "Langkah {count}",
+    "combo": "Kombo x{count}",
+    "newBest": "Rekor baru!"
   },
   "related": {
     "iqTest": "Tes IQ",
@@ -48,5 +51,11 @@
   "head": {
     "title": "Puzzle 2048 | DopaBrain",
     "description": "Game penggabungan ubin angka. Gratis di browser, tanpa mendaftar."
+  },
+  "guide": {
+    "articles": "Artikel terkait"
+  },
+  "a11y": {
+    "skip": "Langsung ke konten"
   }
 }

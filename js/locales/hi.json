@@ -17,7 +17,10 @@
     "shareScore": "स्कोर शेयर",
     "moves": "चालें",
     "maxTile": "अधिकतम टाइल",
-    "moreGames": "और गेम खेलें"
+    "moreGames": "और गेम खेलें",
+    "moveCount": "चालें {count}",
+    "combo": "{count}x कॉम्बो",
+    "newBest": "नया रिकॉर्ड!"
   },
   "related": {
     "iqTest": "आईक्यू टेस्ट",
@@ -48,5 +51,11 @@
   "head": {
     "title": "2048 पज़ल | DopaBrain",
     "description": "संख्या टाइल मर्ज गेम। बिना साइन-अप, ब्राउज़र में मुफ़्त।"
+  },
+  "guide": {
+    "articles": "संबंधित लेख"
+  },
+  "a11y": {
+    "skip": "सामग्री पर जाएं"
   }
 }
