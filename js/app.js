@@ -425,6 +425,8 @@ class Game2048 {
         const cells = this.gridBg.querySelectorAll('.grid-cell');
         if (cells.length === 0) return null;
 
+        // The move counter above the board pushes the board down; the tile layer follows it.
+        this.gridElement.style.top = this.gridBg.offsetTop + 'px';
         const gridRect = this.gridBg.getBoundingClientRect();
         const positions = [];
         let cellSize = 0;
