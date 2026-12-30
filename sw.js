@@ -3,7 +3,7 @@
  * Enables offline functionality and caching
  */
 
-const CACHE_NAME = 'puzzle2048-v17';
+const CACHE_NAME = 'puzzle2048-v18';
 const ASSETS_TO_CACHE = [
     './',
     'index.html',
@@ -50,7 +50,7 @@ self.addEventListener('activate', (event) => {
         caches.keys().then((cacheNames) => {
             return Promise.all(
                 cacheNames
-                    .filter((cacheName) => cacheName !== CACHE_NAME)
+                    .filter((cacheName) => cacheName.startsWith('puzzle2048-') && cacheName !== CACHE_NAME)
                     .map((cacheName) => caches.delete(cacheName))
             );
         })

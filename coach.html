@@ -19,7 +19,7 @@
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/puzzle-2048/coach.html">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
   <link rel="stylesheet" href="css/coach.css">
   <link rel="stylesheet" href="/portal/css/theme-d.css?v=20261218">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-J8GSWM40TV"></script>
@@ -131,7 +131,8 @@
   </main>
   <footer><a href="/portal/tools/" data-i18n="tools">← All tools</a><span data-i18n="footer">Independent helper for the open-source 2048 game concept.</span></footer>
   <div id="toast" role="status" aria-live="polite"></div>
-  <script src="js/coach.js" defer></script>
+  <script src="/portal/js/save-share.js?v=3" defer></script>
+  <script src="js/coach.js?v=20261230" defer></script>
   <script src="/portal/js/cross-promo.js" defer></script>
 </body>
 </html>

@@ -1,5 +1,7 @@
 {
   "game": {
+    "shareText": "Ich habe {n} Punkte in 2048.",
+    "copied": "Kopiert",
     "title": "2048",
     "h1": "2048 Puzzle - Kostenloses Online Zahlen-Strategiespiel",
     "subtitle": "Kombiniere Kacheln um 2048 zu erreichen",

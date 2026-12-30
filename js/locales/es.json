@@ -1,5 +1,7 @@
 {
   "game": {
+    "shareText": "Hice {n} puntos en 2048.",
+    "copied": "Copiado",
     "title": "2048",
     "h1": "2048 Puzzle - Juego de Estrategia Numérica Gratis Online",
     "subtitle": "Combina fichas para llegar a 2048",

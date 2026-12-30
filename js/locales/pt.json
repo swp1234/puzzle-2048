@@ -1,5 +1,7 @@
 {
   "game": {
+    "shareText": "Fiz {n} pontos no 2048.",
+    "copied": "Copiado",
     "title": "2048",
     "h1": "2048 Puzzle - Jogo de Estratégia Numérica Grátis Online",
     "subtitle": "Combine peças para atingir 2048",

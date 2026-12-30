@@ -1,5 +1,7 @@
 {
   "game": {
+    "shareText": "I scored {n} in 2048.",
+    "copied": "Copied",
     "title": "2048",
     "h1": "2048 Puzzle - Free Online Number Strategy Game",
     "subtitle": "Combine tiles to reach 2048",

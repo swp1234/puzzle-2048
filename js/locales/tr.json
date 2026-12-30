@@ -1,5 +1,7 @@
 {
   "game": {
+    "shareText": "2048’de {n} puan yaptım.",
+    "copied": "Kopyalandı",
     "title": "2048",
     "h1": "2048 Bulmaca - Ücretsiz Çevrimiçi Sayı Strateji Oyunu",
     "subtitle": "2048'e ulaşmak için karoları birleştir",

@@ -521,18 +521,25 @@ class Game2048 {
         this.keepPlaying = true;
     }
 
-    shareScore() {
-        const text = `I scored ${this.score} in 2048! Can you beat me? 🧩`;
-        const url = 'https://dopabrain.com/puzzle-2048/';
+    async shareScore() {
+        const text = i18n.t('game.shareText').replace('{n}', this.score);
+        const url = 'https://dopabrain.com/puzzle-2048/?lang=' + encodeURIComponent(i18n.getCurrentLanguage());
         if (navigator.share) {
-            navigator.share({ title: '2048 Puzzle', text, url }).catch(() => {});
-        } else {
-            navigator.clipboard.writeText(`${text}\n${url}`).then(() => {
-                const btn = document.getElementById('share-score-btn');
-                if (btn) { const orig = btn.textContent; btn.textContent = 'Copied!'; setTimeout(() => btn.textContent = orig, 1500); }
-            }).catch(() => {});
+            try {
+                await navigator.share({ title: document.title, text, url });
+                this.trackEvent('share');
+                return;
+            } catch (e) {
+                if (e && e.name === 'AbortError') return;
+            }
         }
+        if (!await SaveShare.copy(`${text}\n${url}`)) return;
         this.trackEvent('share');
+        const btn = document.getElementById('share-score-btn');
+        if (btn) {
+            btn.textContent = i18n.t('game.copied');
+            setTimeout(() => { btn.textContent = i18n.t('game.shareScore'); }, 1500);
+        }
     }
 
     newGame() {

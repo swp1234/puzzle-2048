@@ -1,5 +1,7 @@
 {
   "game": {
+    "shareText": "Skorku di 2048: {n}.",
+    "copied": "Disalin",
     "title": "2048",
     "h1": "2048 Puzzle - Game Strategi Angka Online Gratis",
     "subtitle": "Gabungkan ubin untuk mencapai 2048",
