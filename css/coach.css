@@ -4,3 +4,8 @@
 .result-empty[hidden]{display:none}
 html[data-dopabrain-theme="d"] .recommendation small{color:#8A5A00}
 .board-cell[data-level="3"],.board-cell[data-level="4"],.board-cell[data-level="7"],.board-cell[data-level="8"],.board-cell[data-level="9"],.board-cell[data-level="10"],.board-cell[data-level="11"]{color:#3A2A18}
+
+/* These pages were drawn for a dark page. On the light theme the pale texts and dark boxes need their own colours. */
+@media screen {
+    html[data-dopabrain-theme="d"] .fine a { color: var(--t-accent-ink); }
+}
