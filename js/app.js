@@ -753,7 +753,6 @@ class Game2048 {
         const popup = document.createElement('div');
         popup.textContent = `+${value}`;
         popup.style.cssText = `position:absolute;left:${col * cellSize + cellSize / 2}px;top:${row * cellSize}px;transform:translateX(-50%);font-size:${value >= 128 ? 20 : 16}px;font-weight:800;color:var(--accent,#f39c12);pointer-events:none;z-index:50;opacity:1;transition:all 0.6s ease-out;`;
-        grid.style.position = 'relative';
         grid.appendChild(popup);
         requestAnimationFrame(() => {
             popup.style.top = `${row * cellSize - 30}px`;
@@ -801,7 +800,6 @@ class Game2048 {
             const color = colors[i % colors.length];
             const size = 4 + Math.random() * 4;
             p.style.cssText = `left:${cx}px;top:${cy}px;width:${size}px;height:${size}px;background:${color};box-shadow:0 0 6px ${color};`;
-            grid.style.position = 'relative';
             grid.appendChild(p);
             requestAnimationFrame(() => {
                 p.style.left = (cx + Math.cos(angle) * dist) + 'px';
